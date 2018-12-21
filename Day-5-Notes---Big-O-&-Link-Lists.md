@@ -49,3 +49,48 @@ doThing(10)
 
 {} <=> {} <=> {} <=> {} <=> {} <=> {}
 
+A link list is essentially a bunch of arrays(or objects, or in C struct) of one that point to one another. This means that it can be dynamically allocated into memory.
+
+```
+// When traversing a link list a while-loop is its preferred method.
+
+const util = require('util')
+
+class Node {
+  constructor(value) {
+    this.value = value;
+    this.next = null
+  }
+}
+
+class LinkedList {
+  constructor() {
+    this.head = null;
+  }
+
+  add(value) {
+    let node = new Node(value);
+    if( ! this.head ) {
+      this.head = node;
+      return;
+    }
+
+// this is the magic - this is how we will always traverse these nodes.
+    let current = head;
+    while(current.next) {
+      current = current.next;
+    }
+    
+    current.next = node;
+  }
+}
+
+let list = new LinkedList();
+list.add('Brent');
+list.add('Kristin');
+list.add('Chewy');
+list.add('Wicket');
+
+
+console.log(util.inspect(list,{depth:10}));
+```
