@@ -1,4 +1,8 @@
-# Node Ecosystem
+# Async
+The heart of understanding Async is thinking about the difference between parts of your program that execute Now and Later. If a user has to input something that means that part of your program is going to be executed Later (after the input), but how do you manage this time? How do you ensure that your program still arrives at expected results each time, and doesn't stumble over itself? That is what Async Programming is about.
+
+There are many ways to tackle this issue. The 'old' way is using Callback functions. Nesting functions into one another that trigger in order after something has happened. This leads to the design known as 'callback hell' and can be VERY difficult to sort out. A better way is Promises. Promises are gaining wide support currently, and allow for a clearer style of programming. You don't need to nest functions together, but rather chain them off each other and pass the result of one function to another as needed.
+
 
 ## Summary
 
