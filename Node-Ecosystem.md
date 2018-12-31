@@ -1,6 +1,7 @@
 # Node Ecosystem
 
 ## Summary
+Node.js is an asynchronous event driven runtime environment. It was designed to be able to build scalable network applications, and can handle many connections concurrently.
 
 ### Resources:
 - [Eloquent JS - Chapter 20](https://eloquentjavascript.net/Eloquent_JavaScript.pdf)
