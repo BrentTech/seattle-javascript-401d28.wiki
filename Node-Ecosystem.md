@@ -1,7 +1,9 @@
 # Node Ecosystem
 
 ## Summary
-Node.js is an asynchronous event driven runtime environment. It was designed to be able to build scalable network applications, and can handle many connections concurrently.
+Node.js is an asynchronous event driven runtime environment. It was designed to be able to build scalable network applications, and can handle many connections concurrently. It integrates an Event Loop as a runtime construct instead of a library, and continues to run the Event Loop until there are no more executable callbacks. Node is run on the JS V8 Engine, an open source high performance JS engine by Google.
+
+TDD stands for Test Driven Development. It is method of written code that first has the engineer write tests for the expect outcomes. This process takes time and is often thought of as taking longer than a testing afterwards, however, it significantly reduces the chance that you write bugs into your code. Another benefit of TDD is that you approach the actual coding differently. You spend time thinking through your inputs and outputs, behaviors, and possible issues before you ever write a line of code!
 
 ### Resources:
 - [Eloquent JS - Chapter 20](https://eloquentjavascript.net/Eloquent_JavaScript.pdf)
