@@ -1,5 +1,5 @@
-# Single Responsibility Principle
-## Presented by: Heather C.
+## Single Responsibility Principle
+### Presented by: Heather C.
 
 **S.O.L.I.D.** Principles
 Single Responsibility Principle (SRP)
@@ -14,3 +14,8 @@ Things to consider and terms to know: Cohesion, Coupling, and Robustness.
 **Coupling:** Similar to cohesion, coupling is used to describe how linked modules of an application are to each other; meaning, high cohesion would relate to loose coupling of modules, because their utility is contained within a given module and not across multiple modules.
 
 **Robustness:** Used to describe how well a computer system or algorithm can handle malfunctions and/or mistakes in the code base.
+
+## Open Close Principle
+### Presented by: Tanner S.
+
+This principle is rather simple to understand, but vital to high quality software development. You want to write your code to be open for extension, but closed for modification.
