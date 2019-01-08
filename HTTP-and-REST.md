@@ -3,10 +3,8 @@
 ## Summary
 
 #### Resources
-- [Socket.io Tutorial](https://www.tutorialspoint.com/socket.io/)
-- [Socket.io Chat App](https://socket.io/get-started/chat/)
-- [Getting Started](https://socket.io/docs/)
+- [HTTP Basics](https://code.tutsplus.com/tutorials/http-the-protocol-every-web-developer-must-know-part-1--net-31177)
+- [HTTP and REST](https://www.youtube.com/watch?v=Q-BpqyOT3a8)
 ##### Bookmark Resources
-- [Socket.io Server API](https://socket.io/docs/server-api)
-- [Socket.io Client API](https://socket.io/docs/client-api)
-- [Client Tool](https://amritb.github.io/socketio-client-tool/)
+- [HTTP Reference](https://code-maze.com/the-http-reference/)
+- [REST Reference](https://www.restapitutorial.com/lessons/httpmethods.html)
