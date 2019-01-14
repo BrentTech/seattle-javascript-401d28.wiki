@@ -202,9 +202,8 @@ module.exports = (req, res, next) => {
     let[username, password] = bufferString.split(':');
     let auth = {username, password};
 
-    return User.authenicateBasic(auth) {
+    return User.authenicateBasic(auth)
       .then( user => _authenticate(user) );
-    }
   }
 
   function _authenticate(user) {
