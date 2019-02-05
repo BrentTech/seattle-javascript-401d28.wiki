@@ -2,6 +2,7 @@
 ## Summary
 
 > Redux is a predictable state container for JavaScript apps.
+
 As you develop React apps you may find that having State maintained in a top component becomes too cumbersome. With Redux we can create a Store and wrap out around the top level component using the Provider method available to us through Redux. The Store is where we will maintain state, and have it changed by the Reducers and Actions. These functions VERY similar to Event Emitters. These are all wired by in your components using the mapStateToProps and mapDispatchToProps functions. What these do is bring the global state in that is maintained by the Store and maps them to the components props. So that you can than able to used them by calling props.
 
 ### Resources
