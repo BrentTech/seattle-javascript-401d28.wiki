@@ -1,6 +1,10 @@
 # Dynamic Forms
 ## Summary
 
+There are two main ways to do dynamic forms.
+Redux Forms: This is the best way to manage your form state in Redux. It is particularly good when using one off forms that you want to look a particular way.
+JSON-Schema-Forms: These are really powerful when you have forms that are repetitive or using API tools to handle data.
+
 
 ### Resources
 - [Building Forms in React](https://www.codementor.io/blizzerand/building-forms-using-react-everything-you-need-to-know-iz3eyoq4y)
