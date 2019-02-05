@@ -1,0 +1,13 @@
+# Dynamic Forms
+## Summary
+
+
+### Resources
+- [Building Forms in React](https://www.codementor.io/blizzerand/building-forms-using-react-everything-you-need-to-know-iz3eyoq4y)
+- [Luke W. Modern Form Design](https://channel9.msdn.com/Events/MIX/MIX10/EX03)
+- [Form Design](https://www.youtube.com/watch?v=hPS7LUW7SlA)
+- [Redux-Form](https://redux-form.com/8.1.0/)
+- [JSON-Schema-Form](https://github.com/mozilla-services/react-jsonschema-form)
+
+#### Bookmark
+- [JSON-Schema-Form Playground](https://mozilla-services.github.io/react-jsonschema-form/)
