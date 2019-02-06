@@ -1,5 +1,6 @@
 # Remote API's
 ## Summary
+By default actions in Redux are dispatched synchronously, which is an issue if your application needs to interact with any API. This is where Redux Thunk comes into the picture. In CS a Thunk is a programming concept where a function is used to delay the evaluation of an operation. Redux Thunk is a middleware that gives you the ability to call an action that returns a function, instead of an object. That function receives the store’s dispatch method, which is then used to dispatch regular synchronous actions inside the body of the function once the asynchronous operations have completed.
 
 
 ### Resources
