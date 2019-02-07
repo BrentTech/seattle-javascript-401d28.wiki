@@ -20,3 +20,6 @@ You are given two nodes, the start and the end. They are both in the graph. The
 These progress from using a queue, to using a priority queue (think ER), and finally adding a guess (heuristic) algorithm which guesses how close you are to the end vertex.
 
 > Neighbors are nodes that can be reached via 1 edge
+
+### Resources
+- [Graphs](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-30/resources/graphs.html)
