@@ -1,6 +1,11 @@
 # Context and Hooks
-
 ## Summary
+- Context
+Context provides a way to pass data through the component tree without having to pass props down manually at every level. It is a way of managing state (both variables and functions). The main different between Context and Redux is the implementation. Context can be used anytime that you want to create Application State. It is actually what Redux uses under the hood, and eventually the React team decided to publish the API for use directly.
+
+- Hooks
+
+
 
 ### Resources
 - [Context API](https://reactjs.org/docs/context.html)
