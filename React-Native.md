@@ -1,6 +1,9 @@
 # React Native
 ## Summary
+Expo CLI is an easy way to run your React Native app on a physical device without setting up a development environment.
 
+React Native is able to access and use hardware and OS native controls. Using these controls is faster, and provides a familiar experience to the user. It should be used as often as possible! There are a ton of different native controls. Expo docs are very thorough and detailed.
+ 
 
 ### Resources
 - [Getting Started](https://facebook.github.io/react-native/docs/getting-started)
